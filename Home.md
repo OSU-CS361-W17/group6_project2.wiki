@@ -3,3 +3,5 @@ We realized while doing this project that getting a head start at CS at a young 
 
 ### Selected best 3 designs
 Evan #1
+Nic #1
+Trevor #1
