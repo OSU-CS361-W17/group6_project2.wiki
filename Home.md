@@ -7,6 +7,6 @@ We realized while doing this project that getting a head start at CS at a young 
 ### Chosen 3 best designs are:
 Evan design #1
 
-Nic design #1
+Nick design #1
 
 Trevor design #1
